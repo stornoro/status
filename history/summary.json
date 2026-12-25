@@ -5,16 +5,16 @@
     "icon": "https://raw.githubusercontent.com/stornoro/status/master/assets/favicon.ico",
     "slug": "storno-app",
     "status": "up",
-    "uptime": "99.92%",
+    "uptime": "99.93%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.92%",
-    "time": 982,
-    "timeDay": 819,
-    "timeWeek": 903,
-    "timeMonth": 967,
-    "timeYear": 982,
+    "uptimeYear": "99.93%",
+    "time": 981,
+    "timeDay": 832,
+    "timeWeek": 868,
+    "timeMonth": 964,
+    "timeYear": 981,
     "dailyMinutesDown": {
       "2026-05-21": 167,
       "2026-07-26": 122,
@@ -33,9 +33,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 562,
-    "timeDay": 473,
-    "timeWeek": 550,
-    "timeMonth": 560,
+    "timeDay": 458,
+    "timeWeek": 528,
+    "timeMonth": 561,
     "timeYear": 562,
     "dailyMinutesDown": {
       "2026-08-20": 36
@@ -52,11 +52,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 675,
-    "timeDay": 440,
-    "timeWeek": 558,
+    "time": 674,
+    "timeDay": 540,
+    "timeWeek": 547,
     "timeMonth": 654,
-    "timeYear": 675,
+    "timeYear": 674,
     "dailyMinutesDown": {
       "2026-08-20": 35
     }
@@ -72,11 +72,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 679,
-    "timeDay": 482,
-    "timeWeek": 685,
+    "time": 678,
+    "timeDay": 569,
+    "timeWeek": 651,
     "timeMonth": 673,
-    "timeYear": 679,
+    "timeYear": 678,
     "dailyMinutesDown": {
       "2026-08-20": 35
     }
